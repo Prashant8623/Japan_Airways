@@ -1,12 +1,27 @@
-# React + Vite
+# Assignment – Japan Airways Web Page
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+This is my submission for the assignment.
 
-Currently, two official plugins are available:
+## 📌 Project Overview
+> This is a flight booking form interface built with React and Tailwind CSS.  
+> The form includes "From" and "To" input fields, date picker, passenger selection, and responsive design.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
+- **Frontend:** React, Tailwind CSS 
+- **Language:** JavaScript
+- **Build Tool:** Vite
+- **Version Control:** Git & GitHub
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+## ⚡ Installation & Run Instructions
+
+1. **Clone the Repository**
+   ```bash
+   git clone https://github.com/Prashant8623/Japan_Airways.git
+   cd japanairways
+2. npm install
+3. npm run dev
+   
+
